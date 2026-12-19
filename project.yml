@@ -1,23 +1,27 @@
+
 name: SnapCam
+
 options:
   bundleIdPrefix: com.example
   deploymentTarget:
     iOS: "16.0"
+
 targets:
   SnapCam:
     type: application
     platform: iOS
     sources:
-      - path: .
+      - SnapCamApp.swift
+      - CameraPreview.swift
+      - CameraViewModel.swift
+      - ContentView.swift
     info:
-    path: Info.plist
+      path: Info.plist
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.SnapCam
         PRODUCT_NAME: SnapCam
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1,2"
-        GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
         CODE_SIGN_STYLE: Manual
         CODE_SIGNING_ALLOWED: NO
