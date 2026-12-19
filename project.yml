@@ -8,9 +8,9 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: SnapCam
+      - path: .
     info:
-      path: SnapCam/Info.plist
+    path: Info.plist
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.SnapCam
